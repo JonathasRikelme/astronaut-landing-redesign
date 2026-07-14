@@ -195,6 +195,11 @@ body {
 /*E-book*/
 .ebook-img{
   padding-bottom: 40px;
+  width: 100%;
+}
+.ebook-img img{
+  max-width: 100%;
+  height: auto;
 }
 #ebook H2{
   padding-bottom: 20px;
