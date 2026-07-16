@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Refeição de Astronauta</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="carrosel.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
 </head>
 <body>
@@ -109,21 +110,62 @@
   </section>
 
   <!-- Parceiros -->
-   <section class="section" id="parceiros">
-    <h2>Parceiros</h2>
-    <div class="carrossel">
+  <section class="section" id="parceiros">
+    <h2>Parceiros que confiam na Refeição de Astronauta</h2>
+    <div class="carrossel" id="slider">
 
       <div class="slides">
-
+        
+        <Input type="radio" name="slider" id="slide0">   <!-- clone do slide4 -->
         <Input type="radio" name="slider" id="slide1">
         <Input type="radio" name="slider" id="slide2">
         <Input type="radio" name="slider" id="slide3">
         <Input type="radio" name="slider" id="slide4">
+        <Input type="radio" name="slider" id="slide5">   <!-- clone do slide1 -->
 
+        <!--Imagens do carrossel-->
 
+        <!-- clone do último, fica antes do primeiro -->
+        <div class="img-slide first">
+          <img src="Assets/Images/Profissional4.png" alt="Parceiro 4">
+        </div>
 
+        <div class="img-slide">
+          <img src="Assets/Images/Profissional1.png" alt="Parceiro 1">
+        </div>
+
+        <div class="img-slide">
+          <img src="Assets/Images/Profissional2.png" alt="Parceiro 2">
+        </div>
+
+        <div class="img-slide">
+          <img src="Assets/Images/Profissional3.png" alt="Parceiro 3">
+        </div>
+
+        <div class="img-slide align-slide4">
+          <img src="Assets/Images/Profissional4.png" alt="Parceiro 4">
+        </div>
+
+        <!-- clone do primeiro, fica depois do último -->
+        <div class="img-slide">
+          <img src="Assets/Images/Profissional1.png" alt="Parceiro 1">
+        </div>
+
+        <!--Botões para substituir o input habilitando assim a navegação manual-->
+        <div class="navigation-auto">
+          <div class="auto-btn1"></div>
+          <div class="auto-btn2"></div>
+          <div class="auto-btn3"></div>
+          <div class="auto-btn4"></div>
+        </div>
       </div>
 
+      <div class="manual-navigation">
+        <label for="slide1" class="manual-btn"></label>
+        <label for="slide2" class="manual-btn"></label>
+        <label for="slide3" class="manual-btn"></label>
+        <label for="slide4" class="manual-btn"></label>
+      </div>
     </div>
   </section>
 
@@ -164,6 +206,7 @@
         <button class="btn">Escolher esse kit!</button>
       </div>
     </div>
+  </section>
   <!-- DEPOIMENTOS -->
   <section class="section dark" id="depoimentos">
     <h2>Quem já usou</h2>
@@ -180,6 +223,6 @@
     <button class="btn">Comprar agora</button>
   </section>
 
-  <script src="script.js"></script>
+  <script src="carrosel.js"></script>
 </body>
 </html>

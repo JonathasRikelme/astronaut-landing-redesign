@@ -1,0 +1,108 @@
+.carrossel{
+	margin: 0 auto;
+	width: 100%;
+	max-width: 450px;
+	height: 100%;
+	max-height: 800px;
+	overflow: hidden;
+	position: relative;
+}
+#parceiros H2{
+	font-size: 1.8rem;
+	padding-bottom: 20px;
+}
+.slides{
+	display: flex;
+	width: 600%;
+	height: 100%;
+}
+.slides input{
+	display: none;
+}
+.img-slide{
+	width: 16.6667%; /* 100/6 por conta dos slides clones */
+	position: relative;
+}
+
+.img-slide img{
+	width: 200px;
+	height: 550px;
+}
+.manual-navigation{
+	position: absolute;
+	width: 100%;
+	margin-top: -40px;
+	display: flex;
+	justify-content: center;
+}
+.manual-btn{
+	border: 2px solid #24352a;
+	padding: 5px;
+	border-radius: 10px;
+	cursor: pointer;
+	transition: 1s;
+}
+.manual-btn:not(:last-child){
+	margin-right: 15px;
+}
+
+/*Valores em % quebrados por conta dos clones, com eles passa a ter 6 slides ao todo*/
+#slide0:checked ~ .first{
+	margin-left: 0%;
+	transition: 0.5s;
+}
+#slide1:checked ~ .first{
+	margin-left: -16.6667%;
+	transition: 0.5s;
+}
+#slide2:checked ~ .first{
+	margin-left: -33.3334%;
+		transition: 0.5s;
+}
+#slide3:checked ~ .first{
+	margin-left: -50%;
+		transition: 0.5s;
+}
+#slide4:checked ~ .first{
+	margin-left: -66.6667%;
+		transition: 0.5s;
+}
+#slide5:checked ~ .first{
+	margin-left: -83.3334%;
+	transition: 0.5s;
+}
+/*Desliga a transição para fazer o "teleporte" sem o cliente perceber*/
+.carrossel.no-transition .first{
+	transition: none !important;
+}
+
+.navigation-auto div{
+	border: 2px solid #ffffff;
+	padding: 5px;
+	border-radius: 10px;
+	cursor: pointer;
+	transition: 1s;
+}
+.navigation-auto{
+	position: absolute;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	margin-top: 514px;
+}
+.navigation-auto div:not(:last-child){
+	margin-right: 15px;
+}
+
+#slide1:checked ~ .navigation-auto .auto-btn1{
+	background: #4d7355;
+}
+#slide2:checked ~ .navigation-auto .auto-btn2{
+	background: #4d7355;
+}
+#slide3:checked ~ .navigation-auto .auto-btn3{
+	background: #4d7355;
+}
+#slide4:checked ~ .navigation-auto .auto-btn4{
+	background: #4d7355;
+}
