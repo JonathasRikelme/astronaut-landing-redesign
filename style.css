@@ -209,6 +209,59 @@ body {
   text-align: justify;
   line-height: 1.5;
 }
+
+/*Planos e Preços*/
+#preços h4{
+  color: #497554;
+}
+.Sub-paragrafo{
+  color: #77807a;
+}
+.card.kit{
+  padding: 25px;
+  border: solid 1px #e6e2d6;
+}
+.card.kit:hover{
+  border: solid 1px #4a7d57a4;
+  transition: 0.5s;
+}
+.card.kit h4{
+  color: #5a9268;
+}
+.card.kit h5{
+  color: #77807a;
+}
+.card.kit p{
+  font-weight: bold;
+}
+.card.kit li{
+  padding-bottom: 5px;
+  list-style: none;
+}
+.card.kit li i{
+  color: #5a9268;
+}
+.card.kit ul{
+  padding-bottom: 5px;
+}
+#more-sold{
+  border: solid 1px #5a9268;
+  box-shadow: rgba(90, 146, 104, 0.18) 0px 5px 15px;
+}
+.CTA-comprar .btn-comprar{
+  border-radius: 50px;
+  font-weight: bold;
+  padding: 10px;
+}
+#sold-less{
+  border: solid 2px #e6e2d6;
+  background-color: #fcfaf1;
+  color: #24352a;
+}
+#sold-less:hover{
+  background-color: #a8b89a;
+}
+
 /* BOTÃO */
 .btn {
   background: #5a9268;
@@ -254,6 +307,7 @@ section {
   transition: 0.3s;
   text-align: left;
   line-height: 1.5;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 
 .card:hover {
