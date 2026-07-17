@@ -7,9 +7,12 @@
 	overflow: hidden;
 	position: relative;
 }
+#parceiros{
+	padding-bottom: 30px;
+}
 #parceiros H2{
 	font-size: 1.8rem;
-	padding-bottom: 20px;
+	padding-bottom: 30px;
 }
 .slides{
 	display: flex;

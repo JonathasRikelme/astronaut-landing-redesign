@@ -1,0 +1,44 @@
+#duvidas h4{
+	color: #497554;
+}
+#duvidas h1{
+	margin-bottom: 60px;
+}
+.duvidas-frequentes{
+	background-color: #ffff;
+	padding: 20px;
+	border-radius: 20px;
+	width: 100%;
+
+}
+.duvida{
+	text-align: left;
+	font-size: 18px;
+	font-weight: bold;
+	color: #24352a;
+	display: flex;
+	margin-bottom: 15px;
+}
+.solucao{
+	line-height: 1.5rem;
+	color: #77807a;
+	text-align: left;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+}
+.solucao.ativa {
+  max-height: 630px; /* um valor maior que o conteúdo(textos) se houver uma duvida com um texto maior, tem que aumentar aqui também */
+  opacity: 1;
+}
+.btn-solucaoON{
+	position: absolute;
+	right: 40px;
+	background: none;
+	border: none;
+}
+.btn-solucaoON i{
+	font-size: 20px;
+	color: #77807a;
+}

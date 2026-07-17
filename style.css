@@ -210,7 +210,35 @@ body {
   line-height: 1.5;
 }
 
+/*Certificações*/
+.Certificações{
+  text-align: center;
+  color: #77807a;
+  border-bottom: solid 1px #a8b89a;
+  border-top: solid 1px #a8b89a;
+  padding: 40px 0px 40px 0px;
+  font-weight: bold;
+}
+.contain-text-certificacoes{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  text-align: left;
+  margin-top: 15px;
+}
+.contain-text-certificacoes p{
+  color: #77807a;
+}
+.contain-text-certificacoes i{
+  color: #5a9268;
+  font-size: 25px;
+}
+
 /*Planos e Preços*/
+#preços{
+  padding-bottom: 10px;
+}
 #preços h4{
   color: #497554;
 }
@@ -262,7 +290,8 @@ body {
 #sold-less:hover{
   background-color: #a8b89a;
 }
-/*Garantia e Certificações*/
+
+/*Garantia*/
 .Garantia{
   display: flex;
   align-items: center;
@@ -295,31 +324,10 @@ body {
   line-height: 1.5rem;
 }
 
-.Certificações{
-  text-align: center;
-  color: #77807a;
-  border-bottom: solid 1px #a8b89a;
-  border-top: solid 1px #a8b89a;
-  padding: 40px 0px 40px 0px;
-  font-weight: bold;
-}
-.contain-text-certificacoes{
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 20px;
-  text-align: left;
-  margin-top: 15px;
-}
-.contain-text-certificacoes p{
-  color: #77807a;
-}
-.contain-text-certificacoes i{
-  color: #5a9268;
-  font-size: 25px;
-}
-
 /*Comentarios/Depoimentos*/
+#depoimentos h4{
+  color: #497554;
+}
 .head-coment{
   margin-bottom: 10px;
 }
@@ -357,10 +365,6 @@ body {
 }
 
 
-
-
-
-
 /* BOTÃO */
 .btn {
   background: #5a9268;
@@ -387,8 +391,6 @@ section {
   background: transparent;
 }
 
-
-
 /* CARDS */
 .cards {
   display: flex;
@@ -397,7 +399,6 @@ section {
   margin-top: 30px;
   flex-wrap: wrap;
 }
-
 .card {
   background: #ffffff;
   padding: 20px;
@@ -408,14 +409,6 @@ section {
   line-height: 1.5;
   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
-
 .card:hover {
   transform: translateY(-5px);
-}
-
-/* CTA FINAL */
-.cta {
-  text-align: center;
-  padding: 60px;
-  background: transparent;
 }

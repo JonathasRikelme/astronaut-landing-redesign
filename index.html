@@ -6,6 +6,7 @@
   <title>Refeição de Astronauta</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="carrosel.css">
+  <link rel="stylesheet" href="duvidas.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
 </head>
 <body>
@@ -168,6 +169,20 @@
       </div>
     </div>
   </section>
+  
+  <!--Certificações-->
+  <section class="section" id="Certificações">
+    <div class="Certificações">
+      <p>CERTIFICAÇÕES E PARCEIROS DE CONFIANÇA</p>
+      <div class="contain-text-certificacoes">
+        <p><i class="ti ti-rosette-discount-check"></i> Anvisa</p>
+        <p><i class="ti ti-rosette-discount-check"></i> GMP</p>
+        <p><i class="ti ti-rosette-discount-check"></i> ISO 9001</p>
+        <p><i class="ti ti-rosette-discount-check"></i> Vegan Friendly</p>
+        <p><i class="ti ti-rosette-discount-check"></i> Sem Glúten</p>
+      </div>
+    </div>
+  </section>
 
   <!--Planos e Preços-->
   <section class="section" id="preços">
@@ -218,7 +233,7 @@
       </div>
     </div>
   </section>
-  <!--Garantia e Certificações-->
+  <!--Garantia-->
   <section class="section" id="Garantia e Certificações">
 
     <div class="Garantia">
@@ -226,17 +241,6 @@
       <div class="contain-text">
         <h3>Garantia incondicional de 7 dias</h3>
         <p>Se não gostar, devolvemos 100% do valor investido — sem burocracia.</p>
-      </div>
-    </div>
-
-    <div class="Certificações">
-      <p>CERTIFICAÇÕES E PARCEIROS DE CONFIANÇA</p>
-      <div class="contain-text-certificacoes">
-        <p><i class="ti ti-rosette-discount-check"></i> Anvisa</p>
-        <p><i class="ti ti-rosette-discount-check"></i> GMP</p>
-        <p><i class="ti ti-rosette-discount-check"></i> ISO 9001</p>
-        <p><i class="ti ti-rosette-discount-check"></i> Vegan Friendly</p>
-        <p><i class="ti ti-rosette-discount-check"></i> Sem Glúten</p>
       </div>
     </div>
 
@@ -271,7 +275,7 @@
 
       <div class="card coment">
 
-        <div class="head-coment"><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i></div>
+        <div class="head-coment"><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i></div>
 
         <div class="body-coment">
           <p>"Começei a usar o "comida de astronauta" em 9 de janeiro, hoje 14 de julho perdi aproximadamente 14kg, só elogios há esse alimento..."</p>
@@ -292,12 +296,85 @@
     </div>
   </section>
 
-  <!-- CTA FINAL -->
-  <section class="cta" id="cta">
-    <h2>Comece hoje</h2>
-    <button class="btn">Comprar agora</button>
-  </section>
+  <!-- Duvidas -->
+  <section class="section" id="duvidas">
+    <h4>PERGUNTAS FREQUENTES</h4>
+    <br>
+    <h1>Tire suas dúvidas.</h1>
+    
+    <div class="cards">
 
+      <div class="duvidas-frequentes">
+        <div class="duvida" id="duvida1">
+          <p>Tem contra-indicação e efeitos colaterais?</p> <button onclick="mostrar_solucao('1')" class="btn-solucaoON" id="solucaoON1"><i class="ti ti-chevron-down"></i></button>
+        </div>
+        <div class="solucao" id="solucao1">
+            <p>Este produto não deve ser usado na gestação, amamentação e por lactentes, crianças, adolescentes e idosos, exceto por indicação médica ou nutricionista. Ao consumir este alimento aumentar a ingestão de água.</p>
+        </div>
+      </div>
+
+      <div class="duvidas-frequentes">
+        <div class="duvida" id="duvida2">
+          <p>A composição é natural?</p> <button onclick="mostrar_solucao('2')" class="btn-solucaoON" id="solucaoON2"><i class="ti ti-chevron-down"></i></button>
+        </div>
+        <div class="solucao" id="solucao2">
+            <p>A Refeição de Astronauta é muito mais do que uma simples refeição; é uma fusão cuidadosa de 28 alimentos naturais e saudáveis, meticulosamente selecionados para criar uma formulação única. Cada componente é uma peça valiosa
+               desse quebra-cabeça nutricional, trabalhando em harmonia para oferecer uma experiência de alimentação completa e equilibrada.</p>
+            <br>
+            <p>Entre os elementos essenciais encontrados na Refeição de Astronauta, destacam-se o leite em pó, colágeno, pólen, amaranto, aveia, chia, gergelim,
+               quinoa, castanha do Pará, chlorella, levedo de cerveja, nori, proteína isolada do leite, shitake, spirulina, amêndoa, amendoim, avelã, castanha de caju,
+               macadâmia, noz, noz pecã, pistache, semente de abóbora, semente de girassol, cúrcuma, orégano e pimenta do reino.</p>
+        </div>
+      </div>
+
+      <div class="duvidas-frequentes">
+        <div class="duvida" id="duvida3">
+          <p>Em quanto tempo posso ver os resultados?</p> <button onclick="mostrar_solucao('3')" class="btn-solucaoON" id="solucaoON3"><i class="ti ti-chevron-down"></i></button>
+        </div>
+        <div class="solucao" id="solucao3">
+            <p>Se pese na segunda feira após acordar e urinar.
+              SUBSTITUIR 01 ou 02 refeições diárias. 
+              Repetir o mesmo procedimento na sexta-feira, após acordar e fazer xixi, para ver o quanto emagreceu. 
+              Repetir o mesmo procedimento na próxima segunda-feira ( MANTENDO OU NÃO A DIETA NO FINAL DE SEMANA )</p>
+            <br>
+            <p>OBS: NESSE PROCEDIMENTO, VOCÊ TERÁ INFORMAÇÕES PARA SE POSSÍVEL, CONVERSAR COM O SEU NUTRICIONISTA,
+               e assim identificar qual melhor procedimento seria ideal.</p>
+        </div>
+      </div>
+
+      <div class="duvidas-frequentes">
+        <div class="duvida" id="duvida4">
+          <p>Tem garantias de resultados?</p> <button onclick="mostrar_solucao('4')" class="btn-solucaoON" id="solucaoON4"><i class="ti ti-chevron-down"></i></button>
+        </div>
+        <div class="solucao" id="solucao4">
+            <p>O sucesso está em suas mãos! Ao seguir nossas orientações e comprometer-se com uma jornada de saúde,
+               você está no caminho certo para alcançar seus objetivos. Integre a Refeição de Astronauta em suas refeições, mantenha um estilo de vida ativo
+               e celebre cada conquista. A transformação é sua, e a Refeição de Astronauta está aqui para apoiar sua jornada.</p>
+        </div>
+      </div>
+
+      <div class="duvidas-frequentes">
+        <div class="duvida" id="duvida5">
+          <p>A refeição natural é aprovado pela ANVISA?</p> <button onclick="mostrar_solucao('5')" class="btn-solucaoON" id="solucaoON5"><i class="ti ti-chevron-down"></i></button>
+        </div>
+        <div class="solucao" id="solucao5">
+            <p>A ANVISA, instituição responsável pela regulamentação de produtos para a saúde no Brasil, analisou minuciosamente a Refeição de Astronauta e concedeu sua aprovação,
+               atestando a conformidade do produto com os mais rigorosos padrões de segurança e qualidade. Esta aprovação é um selo de confiança, garantindo aos consumidores que estão
+               escolhendo um produto que atende a todas as normas e regulamentações necessárias.</p>
+            <br>
+            <p>Além disso, a Refeição de Astronauta é classificada de acordo com os critérios estabelecidos pela Portaria 30 da ANVISA, que trata especificamente de alimentos para controle de peso.
+               Esta portaria estabelece diretrizes rigorosas para garantir a qualidade e a segurança de produtos destinados a auxiliar no controle do peso, e a conformidade com essa regulamentação
+               destaca a seriedade com que abordamos a criação e a produção da Refeição de Astronauta.</p>
+            <br>
+            <p>Conclusão Final: Alcançando a plenitude da saúde com Refeição de Astronauta.</p>
+        </div>
+      </div>
+
+
+    </div>
+
+  </section>
+  <script src="script.js"></script>
   <script src="carrosel.js"></script>
 </body>
 </html>
