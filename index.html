@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="carrosel.css">
   <link rel="stylesheet" href="duvidas.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
   <header class="main-header">
@@ -26,14 +28,13 @@
     <div class="hero">
         <div class="container-principal">
             <div class="hero-text">
-                <h1>Sua refeição em cápsulas</h1>
-                <p>Praticidade, energia e nutrição no seu dia</p>
+                <h1>A primeira e única refeição em cápsula do Brasil.</h1>
+                <p>Substitua até 2 refeições por dia com 28 alimentos funcionais em cápsulas prático, natural e feito para quem vive em movimento.</p>
             </div>
 
             <div class="hero-img">
                 <img src="Assets/Images/Product.png" alt="Produto">
             </div>
-            <a class="btn" href="#cta">Quero experimentar</a>
         </div>
     </div>
 
@@ -44,10 +45,14 @@
     <div class="conteudo">
       <ul class="problems-list">
         <li>🍽️ Já tentou mudar a alimentação, mas a rotina corrida sempre te puxa de volta aos velhos hábitos.</li>
-        <li>🧠 Corpo cansado, mente sem foco — mesmo "comendo melhor".</li>
+        <li>🧠 Corpo cansado, mente sem foco mesmo "comendo melhor".</li>
         <li>⚖️ Vive o ciclo de exagerar e compensar, sem achar um equilíbrio real.</li>
         <li>💸 Já gastou com dietas e suplementos que prometem muito e entregam pouco.</li>
       </ul>
+    </div>
+    <div class="btn-cta-inicio">
+      <a class="btn" href="#cta">Quero experimentar</a>
+      <a class="btn-2" href="#beneficios">Conferir Beneficios</a>
     </div>
   </section>
 
@@ -239,15 +244,15 @@
     <div class="Garantia">
       <div class="Icon-shield"><i class="ti ti-shield-check"></i></div>
       <div class="contain-text">
-        <h3>Garantia incondicional de 7 dias</h3>
-        <p>Se não gostar, devolvemos 100% do valor investido — sem burocracia.</p>
+        <h3>Garanta sua tranquilidade</h3>
+        <p>Ao contratar o Programa NeuroLipo, te oferecemos 7 dias de garantia. Caso não esteja satisfeito(a) com o produto, devolvemos 100% do valor investido.</p>
       </div>
     </div>
 
   </section>
   <!-- DEPOIMENTOS -->
   <section class="section" id="depoimentos">
-    <h4>DEPOIMENTOS</h4>
+    <h4>FEEDBACKS</h4>
     <br>
     <h1>Quem já vive essa rotina aprova.</h1>
 
@@ -255,7 +260,7 @@
 
       <div class="card coment">
 
-        <div class="head-coment"><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i></div>
+        <div class="head-coment"><i class="fa-solid fa-star" style="color: rgb(73, 117, 84);"></i><i class="fa-solid fa-star" style="color: rgb(73, 117, 84);"></i><i class="fa-solid fa-star" style="color: rgb(73, 117, 84);"></i><i class="fa-solid fa-star" style="color: rgb(73, 117, 84);"></i></div>
 
         <div class="body-coment">
           <p>"Depois que começei a comer a comida de astronauta, minhas refeições ficaram mais práticas, com isso consegui ter uma vida mais saldável"</p>
@@ -275,7 +280,7 @@
 
       <div class="card coment">
 
-        <div class="head-coment"><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i><i class="ti ti-star"></i></div>
+        <div class="head-coment"><i class="fa-solid fa-star" style="color: rgb(73, 117, 84);"></i><i class="fa-solid fa-star" style="color: rgb(73, 117, 84);"></i><i class="fa-solid fa-star" style="color: rgb(73, 117, 84);"></i><i class="fa-solid fa-star" style="color: rgb(73, 117, 84);"></i><i class="fa-solid fa-star" style="color: rgb(73, 117, 84);"></i></div>
 
         <div class="body-coment">
           <p>"Começei a usar o "comida de astronauta" em 9 de janeiro, hoje 14 de julho perdi aproximadamente 14kg, só elogios há esse alimento..."</p>
@@ -306,7 +311,7 @@
 
       <div class="duvidas-frequentes">
         <div class="duvida" id="duvida1">
-          <p>Tem contra-indicação e efeitos colaterais?</p> <button onclick="mostrar_solucao('1')" class="btn-solucaoON" id="solucaoON1"><i class="ti ti-chevron-down"></i></button>
+          <p onclick="mostrar_solucao(1)">Tem contra-indicação e efeitos colaterais?</p> <button onclick="mostrar_solucao('1')" class="btn-solucaoON" id="solucaoON1"><i class="ti ti-chevron-down"></i></button>
         </div>
         <div class="solucao" id="solucao1">
             <p>Este produto não deve ser usado na gestação, amamentação e por lactentes, crianças, adolescentes e idosos, exceto por indicação médica ou nutricionista. Ao consumir este alimento aumentar a ingestão de água.</p>
@@ -315,7 +320,7 @@
 
       <div class="duvidas-frequentes">
         <div class="duvida" id="duvida2">
-          <p>A composição é natural?</p> <button onclick="mostrar_solucao('2')" class="btn-solucaoON" id="solucaoON2"><i class="ti ti-chevron-down"></i></button>
+          <p onclick="mostrar_solucao(2)">A composição é natural?</p> <button onclick="mostrar_solucao('2')" class="btn-solucaoON" id="solucaoON2"><i class="ti ti-chevron-down"></i></button>
         </div>
         <div class="solucao" id="solucao2">
             <p>A Refeição de Astronauta é muito mais do que uma simples refeição; é uma fusão cuidadosa de 28 alimentos naturais e saudáveis, meticulosamente selecionados para criar uma formulação única. Cada componente é uma peça valiosa
@@ -329,7 +334,7 @@
 
       <div class="duvidas-frequentes">
         <div class="duvida" id="duvida3">
-          <p>Em quanto tempo posso ver os resultados?</p> <button onclick="mostrar_solucao('3')" class="btn-solucaoON" id="solucaoON3"><i class="ti ti-chevron-down"></i></button>
+          <p onclick="mostrar_solucao(3)">Em quanto tempo posso ver os resultados?</p> <button onclick="mostrar_solucao('3')" class="btn-solucaoON" id="solucaoON3"><i class="ti ti-chevron-down"></i></button>
         </div>
         <div class="solucao" id="solucao3">
             <p>Se pese na segunda feira após acordar e urinar.
@@ -344,7 +349,7 @@
 
       <div class="duvidas-frequentes">
         <div class="duvida" id="duvida4">
-          <p>Tem garantias de resultados?</p> <button onclick="mostrar_solucao('4')" class="btn-solucaoON" id="solucaoON4"><i class="ti ti-chevron-down"></i></button>
+          <p  onclick="mostrar_solucao(4)">Tem garantias de resultados?</p> <button onclick="mostrar_solucao('4')" class="btn-solucaoON" id="solucaoON4"><i class="ti ti-chevron-down"></i></button>
         </div>
         <div class="solucao" id="solucao4">
             <p>O sucesso está em suas mãos! Ao seguir nossas orientações e comprometer-se com uma jornada de saúde,
@@ -355,7 +360,7 @@
 
       <div class="duvidas-frequentes">
         <div class="duvida" id="duvida5">
-          <p>A refeição natural é aprovado pela ANVISA?</p> <button onclick="mostrar_solucao('5')" class="btn-solucaoON" id="solucaoON5"><i class="ti ti-chevron-down"></i></button>
+          <p  onclick="mostrar_solucao(5)">A refeição natural é aprovado pela ANVISA?</p> <button onclick="mostrar_solucao('5')" class="btn-solucaoON" id="solucaoON5"><i class="ti ti-chevron-down"></i></button>
         </div>
         <div class="solucao" id="solucao5">
             <p>A ANVISA, instituição responsável pela regulamentação de produtos para a saúde no Brasil, analisou minuciosamente a Refeição de Astronauta e concedeu sua aprovação,
