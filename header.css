@@ -1,0 +1,92 @@
+
+/* HEADER */
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  background: rgba(206, 226, 211, 0.836);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 3rem;
+}
+.header-left {
+  font-weight: bold;
+  padding-left: 20px;
+  display: flex;
+  gap: 20px;
+  width: 50%;
+}
+.header-right {
+  display: flex;
+  justify-content: center;
+  width: 50%;
+  height: 100%;
+  font-weight: bold;
+}
+
+.logo {
+  padding-top: 10px;
+  color:#24352a;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+.btn-bars {
+  background: none;
+  border: none;
+  color: #24352a;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.btn-comprar{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background-color: #5a9268;
+  color: #fbfaf5;
+  width: 100%;
+
+}
+
+.navbar{
+    padding: 25px 20px 25px 20px;
+    display: flex;
+    justify-content: left;
+    position: absolute;
+    top: 48px;
+    width: 50%;
+    z-index: 999;
+    background: rgb(206, 226, 211);
+    backdrop-filter: blur(12px);
+  	max-height: 0;
+	overflow: hidden;
+	opacity: 0;
+	transition: max-height 0.4s ease, opacity 0.4s ease;
+}
+.navbar.Aberta{
+    min-height: 100vh;
+    opacity: 1;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 23px;
+}
+.navbar a{
+    font-weight: bold;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    text-decoration: none;
+    color: #24352a;
+}

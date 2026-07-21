@@ -91,7 +91,7 @@
 	width: 100%;
 	display: flex;
 	justify-content: center;
-	margin-top: 514px;
+	margin-top: 514.3px; /*Altura do preenchimento verde dos botões*/
 }
 .navigation-auto div:not(:last-child){
 	margin-right: 15px;

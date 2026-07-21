@@ -13,64 +13,6 @@ body {
   min-height: 100vh;
 }
 
-/* HEADER */
-.main-header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 20;
-  background: rgba(206, 226, 211, 0.836);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.header-container {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  height: 3rem;
-}
-.header-left {
-  padding-left: 20px;
-  display: flex;
-  gap: 20px;
-  width: 50%;
-}
-.header-right {
-  display: flex;
-  justify-content: center;
-  width: 50%;
-  height: 100%;
-}
-
-.logo {
-  padding-top: 10px;
-  color:#24352a;
-  font-weight: bold;
-  text-decoration: none;
-  letter-spacing: 1px;
-}
-.btn-bars {
-  background: none;
-  border: none;
-  color: #24352a;
-  font-size: 1.5rem;
-  cursor: pointer;
-}
-.btn-comprar{
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  background-color: #5a9268;
-  color: #fbfaf5;
-  width: 100%;
-
-}
-
-
-
 /* CONTAINER */
 .container-principal {
   background: transparent;
@@ -238,11 +180,13 @@ body {
   justify-content: center;
   flex-wrap: wrap;
   gap: 20px;
-  text-align: left;
   margin-top: 15px;
 }
 .contain-text-certificacoes p{
   color: #77807a;
+  display: flex;
+  align-items: center;
+  gap: 3px;
 }
 .contain-text-certificacoes i{
   color: #5a9268;
@@ -341,7 +285,13 @@ body {
   margin-bottom: 5px;
 }
 .contain-text p{
+  font-size: 14px;
   font-family: "Inter", sans-serif;
+}
+@media (max-width: 413px) {
+  .contain-text {
+    font-size: 15px;
+  }
 }
 
 /*Comentarios/Feedback*/

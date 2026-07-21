@@ -1,4 +1,4 @@
-function mostrar_solucao(x) {
+function mostrar_solucao(x) { // função para aparecer a "solução" das duvidas
     const solucao = document.getElementById("solucao" + x);
     const btn_solucao = document.getElementById("solucaoON" + x);
 
@@ -9,4 +9,9 @@ function mostrar_solucao(x) {
     } else {
         btn_solucao.innerHTML = `<i class="ti ti-chevron-down"></i>`;
     }
+}
+
+function MostrarMenu(){
+    const menuOpen = document.querySelector(".navbar");
+    menuOpen.classList.toggle("Aberta");
 }
