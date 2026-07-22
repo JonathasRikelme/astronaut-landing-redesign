@@ -1,0 +1,51 @@
+/*Section Solução*/
+.section-tabela{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: justify;
+  padding: 60px 30px;
+}
+.section-tabela p{
+  padding: 20px 0px 20px 0px;
+  line-height: 1.5;
+  font-family: "Inter", sans-serif;
+}
+.section-tabela a{
+  text-indent: 10px;
+}
+.sub-texto{
+  color: #77807a;
+}
+#tabela-nutricional{
+  padding: 0px;
+  width: 90%;
+  height: 400px;
+  background-color:#ffffff;
+  border: solid 1px #77807a;
+  border-radius: 40px;
+}
+.dados-table{
+  padding: 20px 15px 0px 10px;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+}
+.dados-table h4{
+  padding: 0px;
+  color: #497554;
+}
+.dados-number{
+  color: #24352a;
+}
+.dados{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 15px 0px 15px;
+  color: #77807a;
+  font-weight: bold;
+}
+.dados:not(:last-child){
+  margin-bottom: 5px;
+  border-bottom: solid 1px #77807abb;
+}

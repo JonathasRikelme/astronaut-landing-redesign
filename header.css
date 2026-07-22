@@ -58,35 +58,35 @@
 }
 
 .navbar{
-    padding: 25px 20px 25px 20px;
-    display: flex;
-    justify-content: left;
-    position: absolute;
-    top: 48px;
-    width: 50%;
-    z-index: 999;
-    background: rgb(206, 226, 211);
-    backdrop-filter: blur(12px);
-  	max-height: 0;
+  padding: 25px 20px 25px 20px;
+  display: flex;
+  justify-content: left;
+  position: absolute;
+  top: 48px;
+  width: 50%;
+  z-index: 999;
+  background: rgb(206, 226, 211);
+  backdrop-filter: blur(12px);
+  max-height: 0;
 	overflow: hidden;
 	opacity: 0;
 	transition: max-height 0.4s ease, opacity 0.4s ease;
 }
 .navbar.Aberta{
-    min-height: 100vh;
-    opacity: 1;
+  min-height: 100vh;
+  opacity: 1;
 }
 .navbar ul{
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    align-items: left;
-    gap: 23px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  gap: 23px;
 }
 .navbar a{
-    font-weight: bold;
-    font-size: 20px;
-    font-family: "Inter", sans-serif;
-    text-decoration: none;
-    color: #24352a;
+  font-weight: bold;
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  text-decoration: none;
+  color: #24352a;
 }
