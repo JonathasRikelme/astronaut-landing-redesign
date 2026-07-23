@@ -1,0 +1,113 @@
+.carrossel_lojas{
+	margin: 0 auto;
+	width: 100%;
+	max-width: 450px;
+	height: 100%;
+	max-height: 600px;
+	overflow: hidden;
+	position: relative;
+}
+.slides_lojas{
+	display: flex;
+	width: 600%;
+	height: 100%;
+}
+.slides_lojas input{
+	display: none;
+}
+.img-slide_lojas{
+	width: 16.6667%; /* 100/6 por conta dos slides clones */
+	position: relative;
+}
+#Lojas-Fisicas h2{
+    margin-bottom: 10px;
+}
+#Lojas-Fisicas p{
+  color: #77807a;
+  font-family: "Inter", sans-serif;
+  margin-bottom: 30px;
+}
+.img-slide_lojas img{
+	width: 300px;
+	height: 500px;
+    border-radius: 20px;
+    border: solid 2px #77807a;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.manual-navigation_lojas{
+	position: absolute;
+	width: 100%;
+	margin-top: -30px;
+	display: flex;
+	justify-content: center;
+}
+.manual-btn_lojas{
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s;
+}
+.manual-btn_lojas:not(:last-child){
+	margin-right: 15px;
+}
+
+/*Valores em % quebrados por conta dos clones, com eles passa a ter 6 slides ao todo*/
+#slide_lojas0:checked ~ .first{
+	margin-left: 0%;
+	transition: 0.5s;
+}
+#slide_lojas1:checked ~ .first{
+	margin-left: -16.6667%;
+	transition: 0.5s;
+}
+#slide_lojas2:checked ~ .first{
+	margin-left: -33.3334%;
+	transition: 0.5s;
+}
+#slide_lojas3:checked ~ .first{
+	margin-left: -50%;
+	transition: 0.5s;
+}
+#slide_lojas4:checked ~ .first{
+	margin-left: -66.6667%;
+	transition: 0.5s;
+}
+#slide_lojas5:checked ~ .first{
+	margin-left: -83.3334%;
+	transition: 0.5s;
+}
+/*Desliga a transição para fazer o "teleporte" sem o cliente perceber*/
+.carrossel_lojas.no-transition_lojas .first{
+	transition: none !important;
+}
+
+.navigation-auto_lojas div{
+	border: 2px solid #ffffff;
+	padding: 5px;
+	border-radius: 10px;
+	cursor: pointer;
+	transition: 1s;
+}
+.navigation-auto_lojas{
+	position: absolute;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	margin-top: 475.3px; /*Altura do preenchimento verde dos botões*/
+}
+.navigation-auto_lojas div:not(:last-child){
+	margin-right: 15px;
+}
+
+#slide_lojas1:checked ~ .navigation-auto_lojas .auto-btn_lojas1{
+	background: #4d7355;
+}
+#slide_lojas2:checked ~ .navigation-auto_lojas .auto-btn_lojas2{
+	background: #4d7355;
+}
+#slide_lojas3:checked ~ .navigation-auto_lojas .auto-btn_lojas3{
+	background: #4d7355;
+}
+#slide_lojas4:checked ~ .navigation-auto_lojas .auto-btn_lojas4{
+	background: #4d7355;
+}

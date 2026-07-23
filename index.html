@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="duvidas.css">
   <link rel="stylesheet" href="header.css">
   <link rel="stylesheet" href="Tabela_Nutricional.css">
+  <link rel="stylesheet" href="Lojas_Fisicas.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -38,6 +39,7 @@
   </header>
 
   <!-- HERO -->
+  <section class="section" id="hero">
     <div class="hero">
         <div class="container-principal">
             <div class="hero-text">
@@ -50,7 +52,7 @@
             </div>
         </div>
     </div>
-
+  </section>
   <!-- PROBLEMAS -->
   <section class="section-problem" id="problemas">
     <h2>Esse método é para você que:</h2>
@@ -287,7 +289,66 @@
     <p class="sub-texto">Quer mais detalhes? faça o dowload da tabela nutricional.</p>
     <a href="Assets/Images/TABELA-NUTRICIONAL-REFEICAO-DE-ASTRONAUTA.pdf" class="btn" download="TABELA-NUTRICIONAL-REFEICAO-DE-ASTRONAUTA.pdf">Dowload<i class="fa-solid fa-download" style="color: rgb(255, 255, 255);"></i></a>
   </section>
+  <!--LOJAS FISICAS-->
+  <section class="section" id="Lojas-Fisicas">
+    <h2>Ficou com receio?</h2>
+    <p>Visite nossas lojas fisicas parceiras do comida de astronauta e confira o produto pessoalmente.</p>
+    <div class="carrossel_lojas" id="slider_lojas">
 
+      <div class="slides_lojas">
+        
+        <Input type="radio" name="slider_lojas" id="slide_lojas0">   <!-- clone do slide4 -->
+        <Input type="radio" name="slider_lojas" id="slide_lojas1">
+        <Input type="radio" name="slider_lojas" id="slide_lojas2">
+        <Input type="radio" name="slider_lojas" id="slide_lojas3">
+        <Input type="radio" name="slider_lojas" id="slide_lojas4">
+        <Input type="radio" name="slider_lojas" id="slide_lojas5">   <!-- clone do slide1 -->
+
+        <!--Imagens do carrossel-->
+
+        <!-- clone do último, fica antes do primeiro -->
+        <div class="img-slide_lojas first">
+          <img src="Assets/Images/Local4.webp" alt="loja 4">
+        </div>
+
+        <div class="img-slide_lojas">
+          <img src="Assets/Images/Local1.webp" alt="loja 1">
+        </div>
+
+        <div class="img-slide_lojas">
+          <img src="Assets/Images/Local2.webp" alt="loja 2">
+        </div>
+
+        <div class="img-slide_lojas">
+          <img src="Assets/Images/Local3.webp" alt="loja 3">
+        </div>
+
+        <div class="img-slide_lojas align-slide4">
+          <img src="Assets/Images/Local4.webp" alt="loja 4">
+        </div>
+
+        <!-- clone do primeiro, fica depois do último -->
+        <div class="img-slide_lojas">
+          <img src="Assets/Images/Local1.webp" alt="loja 1">
+        </div>
+
+        <!--Botões para substituir o input habilitando assim a navegação manual-->
+        <div class="navigation-auto_lojas">
+          <div class="auto-btn_lojas1"></div>
+          <div class="auto-btn_lojas2"></div>
+          <div class="auto-btn_lojas3"></div>
+          <div class="auto-btn_lojas4"></div>
+        </div>
+      </div>
+
+      <div class="manual-navigation_lojas">
+        <label for="slide_lojas1" class="manual-btn_lojas"></label>
+        <label for="slide_lojas2" class="manual-btn_lojas"></label>
+        <label for="slide_lojas3" class="manual-btn_lojas"></label>
+        <label for="slide_lojas4" class="manual-btn_lojas"></label>
+      </div>
+    </div>
+  </section>
   <!-- Feedbacks -->
   <section class="section" id="FeedBacks">
     <h4>FEEDBACKS</h4>
@@ -417,7 +478,48 @@
     </div>
 
   </section>
+  <a class="btn-whatsapp" href="https://wa.me/5581971212223" target="_blank"><i class="fa-brands fa-whatsapp" style="color: #ffffff;"></i> Whatsapp</a>
+
+  <footer>
+    <div class="info-footer" id="Sobre-empresa">
+      <img src="Assets/Images/Logo.png" alt="logo_comida_de_astronauta">
+      <p>
+        Nutrição inteligente para quem busca praticidade, equilíbrio e tecnologia alimentar no dia a dia.
+        Transformando a sua alimentação com uma solução prática, funcional e desenvolvida para acompanhar a rotina moderna.
+      </p>
+    </div>
+
+    <div class="info-footer" id="Links">
+      <h4>Links</h4>
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#ebook">E-book</a></li>
+          <li><a href="#parceiros">Parceiros</a></li>
+          <li><a href="#Certificações">Certificações</a></li>
+          <li><a href="#preços">Kits</a></li>
+          <li><a href="#Lojas-Fisicas">Lojas fisicas</a></li>
+          <li><a href="#FeedBacks">FeedBacks</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+        </ul>
+    </div>
+
+    <div class="info-footer" id="Contato">
+      <h4>Contato</h4>
+      <a href=""><i class="fa-brands fa-instagram" style="color: rgb(249, 255, 250);"></i> Instagram</a>
+      <a href=""><i class="fa-regular fa-envelope" style="color: rgb(249, 255, 250);"></i> E-mail</a>
+    </div>
+
+    <div class="info-footer" id="Politica de Privacidade">
+      <a href="#">Politica de Privacidade</a>
+      <a href="#">Termos de uso</a>
+      <br>
+      <p>&copy; 2026 Comida de Astronauta</p>
+    </div>
+  </footer>
+
   <script src="script.js"></script>
-  <script src="carrosel.js"></script>
+  <script src="Carrossel_Parceiros.js"></script>
+  <script src="Carrossel_Lojas.js"></script>
 </body>
 </html>

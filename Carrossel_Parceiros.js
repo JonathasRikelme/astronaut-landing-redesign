@@ -1,3 +1,4 @@
+//carrossel parceiros
 let contador = 1; // sempre representa o slide REAL atual (1 a 4)
 
 const slider = document.getElementById("slider");
