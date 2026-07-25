@@ -20,7 +20,7 @@ body {
   gap: 20px;
   align-items: flex-start;
   flex-wrap: wrap;
-  min-height: 100dvh;
+  min-height: 100svh;
 }
 
 /* HERO */
@@ -57,7 +57,19 @@ body {
   background-color: #5a9268;
   color: #fbfaf5;
 }
-
+@media(height < 770px){
+  .hero-text h1{
+    font-size: 27px;
+  }
+  .hero-text p{
+    font-size: 15px;
+    padding: 0px 0px 7px 0px;
+  }
+  .hero .btn{
+    padding: 13px 15px 13px 15px;
+    font-size: 15px;
+  }
+}
 /* IMAGEM */
 .hero-background{
   position: absolute;
@@ -333,7 +345,7 @@ body {
 /* BOTÃO */
 .btn {
   background: #5a9268;
-  border: none;
+  border: solid 1px #77807abb;
   padding: 15px 35px;
   border-radius: 50px;
   cursor: pointer;
@@ -343,25 +355,13 @@ body {
   text-decoration: none;
   color: #fbfaf5;
   box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
 }
 
-.btn:hover {
+.btn:active {
   background: #4a7a57;
-}
-.btn-2{
-  background: #ffffff;
-  border: solid 1px #77807abb;
-  padding: 15px 35px;
-  border-radius: 50px;
-  cursor: pointer;
-  font-size: 16px;
-  font-weight: bold;
-  transition: 0.3s;
-  text-decoration: none;
-  color: #24352a;
-}
-.btn-2:hover{
-  background-color: #7cc08d;
 }
 
 footer{
@@ -450,7 +450,7 @@ section {
 .btn-whatsapp{
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 8px;
   position: fixed;
   bottom: 30px;
   right: 20px;
