@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="CSS/header.css">
   <link rel="stylesheet" href="CSS/Tabela_Nutricional.css">
   <link rel="stylesheet" href="CSS/Lojas_Fisicas.css">
+  <link rel="stylesheet" href="CSS/Responsividade_Pc.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -18,10 +19,22 @@
   <header class="main-header">
     <div class="header-container">
       <div class="header-left">
-        <button class="btn-bars" onclick="MostrarMenu()">☰</button>
-        <a class="logo" href="#">Astronauta</a>
+        <button class="btn-bars" onclick="MostrarMenu()">☰</button> <!--Só aparece quando for tela mobile, definido pelo javascript-->
+        <p class="logo">Astronauta</p>
       </div>
-      <div class="navbar">
+      <div class="navbar_pc"><!--Só aparece quando for PC!!!, definido pelo javascript-->
+        <ul>
+          <li><a href="#beneficios"><i class="fa-solid fa-hand-holding-dollar" style="color: rgb(36, 53, 42);"></i> Beneficios</a></li>
+          <li><a href="#ebook"><i class="fa-solid fa-book" style="color: rgb(36, 53, 42);"></i> E-book</a></li>
+          <li><a href="#parceiros"><i class="fa-solid fa-people-line" style="color: rgb(36, 53, 42);"></i> Parceiros</a></li>
+          <li><a href="#Certificações"><i class="fa-solid fa-award" style="color: rgb(36, 53, 42);"></i> Certificações</a></li>
+          <li><a href="#preços"><i class="fa-solid fa-tag" style="color: rgb(36, 53, 42);"></i> Nossos Kits</a></li>
+          <li><a href="#Tabela_Nutricional"><i class="fa-solid fa-table" style="color: rgb(36, 53, 42);"></i> Tabela Nutricional</a></li>
+          <li><a href="#FeedBacks"><i class="fa-solid fa-comments" style="color: #24352a;"></i> FeedBacks</a></li>
+          <li><a href="#duvidas"><i class="fa-solid fa-circle-question" style="color: rgb(36, 53, 42);"></i> Dúvidas</a></li>
+        </ul>
+      </div>
+      <div class="navbar"><!--Só aparece quando for tela mobile, definido pelo javascript-->
         <ul>
           <li><a href="#beneficios" onclick="MostrarMenu()"><i class="fa-solid fa-hand-holding-dollar" style="color: rgb(36, 53, 42);"></i> Beneficios</a></li>
           <li><a href="#ebook" onclick="MostrarMenu()"><i class="fa-solid fa-book" style="color: rgb(36, 53, 42);"></i> E-book</a></li>
@@ -66,7 +79,7 @@
     <br>
     <h1>Passo a passo da sua transformação</h1>
 
-    <div class="cards">
+    <div class="cards" id="cards-beneficios">
       <div class="card">
         <div class="Icone-Card"><i class="ti ti-bolt"></i></div>
         <h4>Mais foco e energia</h4>
@@ -109,9 +122,11 @@
     <div class="ebook-img">
       <img src="Assets/Images/E-book.png" alt="E-book">
     </div>
-    <h2>Bônus! E-Book Gratuito.</h2>
-    <p>Você não precisa morar na NASA pra comer como um astronauta só entender como otimizar energia e foco com o que tem à mão. Este e-book mostra como transformar sua alimentação em combustível real: prática, leve, com alta performance e zero enrolação. Aprenda a montar refeições completas em minutos, com combinações que nutrem, sustentam e te fazem funcionar no modo “missão cumprida”.</p>
-    <a class="btn" href="#preços">Aproveitar a oferta <i class="fa-solid fa-arrow-right" style="color: rgb(255, 255, 255);"></i></a>
+    <div class="contain">
+      <h2>Bônus! E-Book Gratuito.</h2>
+      <p>Você não precisa morar na NASA pra comer como um astronauta só entender como otimizar energia e foco com o que tem à mão. Este e-book mostra como transformar sua alimentação em combustível real: prática, leve, com alta performance e zero enrolação. Aprenda a montar refeições completas em minutos, com combinações que nutrem, sustentam e te fazem funcionar no modo “missão cumprida”.</p>
+      <a class="btn" href="#preços">Aproveitar a oferta <i class="fa-solid fa-arrow-right" style="color: rgb(255, 255, 255);"></i></a>
+    </div>
   </section>
 
   <!-- Parceiros -->
@@ -197,7 +212,7 @@
     <h1>Escolha o Kit ideal para a sua rotina</h1>
     </br>
     <p class="Sub-paragrafo">Frete grátis a partir de 2 potes. Garantia incondicional de 7 dias.</p>
-    <div class="cards">
+    <div class="cards" id="cards-preços">
       <div class="card kit">
         <h5>1 pote</h5>
         <h2>R$ 109,90/mês</h2>
@@ -530,6 +545,7 @@
   <script src="JS/script.js"></script>
   <script src="JS/Carrossel_Parceiros.js"></script>
   <script src="JS/Carrossel_Lojas.js"></script>
+  <script src="JS/Responsividade_Pc.js"></script>
   <script src="JS/Background-animado.js"></script>
 </body>
 </html>

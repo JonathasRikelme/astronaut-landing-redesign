@@ -50,15 +50,21 @@ body {
   font-size: 18px;
   color: #ffffff;
   font-family: "Inter", sans-serif;
+  opacity: 0;
+  animation: aparecer 0.8s ease-out forwards;
+  animation-delay: 3.2s;
 }
 
-/* Envolve o botão, corta o gradiente giratório no formato de pílula */
+/* Envolve o botão, corta o gradiente giratório no formato de  pílula */
 .hero .cta-wrap {
   position: relative;
   display: inline-block;
   padding: 3px;              /* espessura do "feixe" visível ao redor do botão */
   border-radius: 50px;
   overflow: hidden;
+  opacity: 0;
+  animation: aparecer 0.8s ease-out forwards;
+  animation-delay: 3.2s;
 }
 
 /* Gradiente cônico girando por trás do botão */
@@ -531,6 +537,16 @@ section {
     transform: translateX(0px);
   }
   
+}
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 @supports not (animation-timeline: view()) { /*Suporte para navegadores antigos oui que são menos utilizados kkkkkkkk, o elemento aparece estatico infves de ter a animação*/
   .reveal {
