@@ -52,22 +52,51 @@ body {
   font-family: "Inter", sans-serif;
 }
 
-.hero .btn{
-  padding: 15px 20px 15px 20px;
+/* Envolve o botão, corta o gradiente giratório no formato de pílula */
+.hero .cta-wrap {
+  position: relative;
+  display: inline-block;
+  padding: 3px;              /* espessura do "feixe" visível ao redor do botão */
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+/* Gradiente cônico girando por trás do botão */
+.hero .cta-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -60%;                /* maior que o container, cobre qualquer ângulo do giro */
+  background: conic-gradient(
+    from 0deg,
+    transparent 0%,
+    transparent 70%,
+    #ffffff 85%,
+    #d4e2c6 90%,
+    transparent 95%
+  );
+  animation: girar 3s linear infinite;
+}
+
+/* Botão em si, cobrindo o miolo do gradiente */
+.hero .btn {
+  position: relative;
+  z-index: 1;
+  padding: 15px 20px;
   background-color: #5a9268;
   color: #fbfaf5;
+  border-radius: 50px;
 }
-@media(height < 770px){
-  .hero-text h1{
-    font-size: 27px;
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
   }
-  .hero-text p{
-    font-size: 15px;
-    padding: 0px 0px 7px 0px;
-  }
-  .hero .btn{
-    padding: 13px 15px 13px 15px;
-    font-size: 15px;
+}
+
+/* Acessibilidade: respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  .hero .cta-wrap::before {
+    animation: none;
   }
 }
 /* IMAGEM */
@@ -98,19 +127,6 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center 20%;
-}
-@media (max-height: 700px) {
-  .hero-background img,
-  .hero-background video {
-    object-position: center 45%;
-  }
-}
-
-@media (max-height: 600px) {
-  .hero-background img,
-  .hero-background video {
-    object-position: center 55%;
-  }
 }
 
 /*Problemas (dores do publico)*/
@@ -295,12 +311,6 @@ body {
   font-size: 14px;
   font-family: "Inter", sans-serif;
 }
-@media (max-width: 413px) {
-  .contain-text {
-    font-size: 15px;
-  }
-}
-
 /*Comentarios/Feedback*/
 #depoimentos h4{
   color: #497554;
@@ -339,29 +349,6 @@ body {
   font-size: 14px;
   font-weight: bold;
   color: #77807a;
-}
-
-
-/* BOTÃO */
-.btn {
-  background: #5a9268;
-  border: solid 1px #77807abb;
-  padding: 15px 35px;
-  border-radius: 50px;
-  cursor: pointer;
-  font-size: 16px;
-  font-weight: bold;
-  transition: 0.3s;
-  text-decoration: none;
-  color: #fbfaf5;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.btn:active {
-  background: #4a7a57;
 }
 
 footer{
@@ -423,6 +410,27 @@ section {
   font-family: "Fraunces", serif;
   transition: 1s;
 }
+/* BOTÃO */
+.btn {
+  background: #5a9268;
+  border: solid 1px #77807abb;
+  padding: 15px 35px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+  text-decoration: none;
+  color: #fbfaf5;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn:active {
+  background: #4a7a57;
+}
 
 /* CARDS */
 .cards {
@@ -442,6 +450,10 @@ section {
   line-height: 1.5;
   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
   font-family: "Inter", sans-serif;
+  animation: Surgir linear;
+  animation-timeline: view();
+  animation-duration: 0.5s;
+  animation-range: entry 0% cover 30%;
 }
 .card:hover {
   transform: translateY(-5px);
@@ -466,4 +478,64 @@ section {
 }
 .btn-whatsapp i{
   font-size: 23px;
+}
+@media (max-height: 700px) {
+  .hero-background img,
+  .hero-background video {
+    object-position: center 45%;
+  }
+}
+
+@media (max-height: 600px) {
+  .hero-background img,
+  .hero-background video {
+    object-position: center 55%;
+  }
+}
+@media (max-width: 413px) {
+  .contain-text {
+    font-size: 15px;
+  }
+}
+@media(height < 770px){
+  .hero-text h1{
+    font-size: 28px;
+  }
+  .hero-text p{
+    font-size: 16px;
+    padding: 0px 0px 15px 0px;
+  }
+  .hero .btn{
+    padding: 13px 15px 13px 15px;
+    font-size: 16px;
+  }
+}
+@keyframes Surgir {
+  from{
+    opacity: 0;
+    scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+  
+}
+@keyframes Left-In {
+  from{
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to{
+    opacity: 1;
+    transform: translateX(0px);
+  }
+  
+}
+@supports not (animation-timeline: view()) { /*Suporte para navegadores antigos oui que são menos utilizados kkkkkkkk, o elemento aparece estatico infves de ter a animação*/
+  .reveal {
+    opacity: 1;
+    scale: 1;
+    animation: none;
+  }
 }

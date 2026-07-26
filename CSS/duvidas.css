@@ -9,6 +9,10 @@
 	padding: 20px;
 	border-radius: 20px;
 	width: 100%;
+  	animation: Left-In linear;
+  	animation-duration: 1s;
+    animation-timeline: view();
+	animation-range: entry 0% cover 25%;
 
 }
 .duvida{
